@@ -1,20 +1,23 @@
-# IELTS Vocabulary Builder
+# IELTS Lexicon
 
-Static HTML/CSS/JavaScript project. No login, backend, or database required.
+A professional responsive static IELTS vocabulary learning application.
 
 ## Run
-Open `index.html` in a browser, or serve this folder with any static web server.
+Open `index.html` in a modern browser or publish this repository with GitHub Pages. No build, server, backend, API, login or database is required.
 
-## Included
-- Searchable vocabulary with English explanations and Bangla meanings
-- Pagination (10, 20, 40 rows per page)
-- Vocabulary tier selector (300 / 600 / 1,000)
-- MCQ exam with 10 / 20 / 40 questions and instant scoring
-- Responsive layout for mobile and desktop
+## Features
+- English definitions and Bangla meanings
+- Separate Synonyms & Antonyms page, searchable and paginated
+- MCQ exams with 10 / 20 / 40 questions and 2 / 4 / 5 / 10 / 20 / 40 answer-choice settings
+- Instant local scoring without authentication or database
+- Responsive mobile and desktop UI
 - AdSense placeholder positions
+- GitHub Pages workflow
 
-## Important content note
-This starter build currently contains 544 curated vocabulary entries. The tier selector is ready for 300/600/1,000-entry collections; add more bilingual entries to `vocabulary.json` to fill the larger tiers. The app reads its embedded copy in `index.html`, so after editing the JSON, replace the `const vocabulary = [...]` data in `index.html` with the updated array (or use a build step to generate it).
+## Data
+`vocabulary.json` is the canonical editable data file. Each item contains `word`, `english`, `bangla`, `synonyms[]`, and `antonyms[]`. The same collection is embedded in `index.html` so the static page works from a direct file open without a fetch step.
+
+Current collection: 544 unique entries. Tier controls use the available data and do not claim missing words. Synonyms and antonyms depend on context; `No direct antonym in common use` is used where a natural opposite is not meaningful.
 
 ## Google AdSense
-Ad placeholders are not live ads. After your site is approved, replace the placeholder `<div class="ad-slot">` blocks with the official responsive AdSense code and your publisher/ad-unit identifiers. Follow AdSense policies and applicable consent requirements.
+Advertisement areas are placeholders and not live ads. Replace them with official responsive ad-unit code and your approved publisher details after approval. Follow Google publisher policies and applicable consent requirements.
