@@ -1,31 +1,34 @@
-# Project instructions
+# IELTS Lexicon project instructions
 
 ## Architecture
-- Static HTML/CSS/JavaScript IELTS vocabulary site hosted on GitHub Pages.
-- Keep it framework-free: no npm/build step, server, database, login, API or secrets unless explicitly requested.
-- Preserve `.github/workflows/static.yml`.
+- Static HTML, CSS and JavaScript site for GitHub Pages.
+- Keep the project framework-free unless explicitly requested: no build system, backend, database, login or API.
+- Preserve the existing GitHub Pages workflow.
 
-## Data conventions
-- `vocabulary.json` is the canonical source. Each entry must contain `word`, `english`, `bangla`, `synonyms` (array) and `antonyms` (array).
-- Synonyms and antonyms must fit the relevant sense and part of speech. They are context-sensitive: do not add unrelated terms.
-- When no natural opposite exists, use `["No direct antonym in common use"]` instead of forcing one.
-- Keep the embedded dataset in `index.html` synchronised with `vocabulary.json` so a direct file open works without fetching data.
+## Data
+- `vocabulary.json` is canonical; keep its embedded copy in `index.html` exactly synchronised.
+- Each entry needs `word`, `english`, `bangla`, `synonyms[]`, and `antonyms[]`.
+- Do not claim more unique entries than actually exist. Clearly describe inflected forms as word forms rather than separate headwords.
+- Keep definitions and Bengali translations accurate and useful for IELTS learners.
+- Avoid misleading synonyms/antonyms; use a clear no-direct-antonym note when appropriate.
 
-## UI and behaviour
-- Maintain the professional, responsive, mobile-first interface.
-- Keep separate navigation pages for Vocabulary, Synonyms & Antonyms, MCQ Practice and About.
-- Keep each list's search, tier and pagination independent.
-- Use accessible labels, keyboard-operable controls, visible focus states and readable contrast.
-- Keep advertising placements separate from quiz controls; ad placeholders are not live advertisements.
+## MCQ behaviour
+- Language choices: English, বাংলা, Both.
+- Both mode must show question prompts and every answer option in both languages.
+- Support 10/20/40 questions and 2/4/5/10/20/40 answer choices.
+- Distractors must be unique and there must be exactly one correct answer.
+- After submission, always highlight the correct option green; highlight a selected wrong option red; disable all answer inputs and show the score.
+- Results are calculated locally; no user data or scores are sent to a server.
 
-## MCQ
-- Support 10, 20 and 40 questions and 2, 4, 5, 10, 20 and 40 answer-choice counts.
-- Generate one correct answer and distinct distractors; never repeat an answer option.
-- Show local scoring after submission and disable duplicate submission.
+## UI and accessibility
+- Maintain professional responsive mobile-first design.
+- Mobile tables should be readable without horizontal scrolling.
+- Keep navigation, search, pagination and quiz controls usable on touch screens.
+- Use semantic labels, visible focus, sufficient contrast and keyboard-operable controls.
+- Keep advertisement placeholders separate from study controls.
 
-## Validation before changes
-- Parse `vocabulary.json` and ensure every entry has valid fields and non-empty synonym/antonym arrays.
-- Ensure embedded HTML data matches the JSON file.
-- Check navigation, filtering, pagination, quiz generation/submission and mobile layout.
-- Claim only the real number of unique words present, not the future 1,000-word target.
-- Update README when project features or behaviour change.
+## Validation
+- Validate JSON and required fields.
+- Ensure embedded data equals `vocabulary.json`.
+- Test all language modes, option counts, scoring and correct/wrong answer highlighting.
+- Check mobile layout and GitHub Pages compatibility before committing.
