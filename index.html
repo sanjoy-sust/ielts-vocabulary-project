@@ -28,18 +28,17 @@ function startQuiz(){
  const n=Math.min(Number($("quizCount").value),vocabulary.length),choiceCount=Number($("optionCount").value),type=$("quizType").value;
  const clean=(arr)=>arr.filter(x=>x&&!/^(No direct antonym|Context-dependent alternative|Related form)/i.test(x));
  const pool=vocabulary.flatMap(w=>[{kind:"meaning",word:w.word,english:w.english,bangla:w.bangla,correct:w.bangla,correctEn:w.english,correctBn:w.bangla},{kind:"synonym",word:w.word,english:w.english,bangla:w.bangla,correct:clean(w.synonyms)[0],terms:clean(w.synonyms)},{kind:"antonym",word:w.word,english:w.english,bangla:w.bangla,correct:clean(w.antonyms)[0],terms:clean(w.antonyms)}].filter(q=>q.correct&&(type==="all"||q.kind===type)));
- const shuffled=pool.sort(()=>Math.random()-.5);
+ const shuffled=pool.sort(()=>Math.random()-.5),lang=$("quizLanguage").value;
  quiz=shuffled.slice(0,n).map(q=>{
-   let correct=q.kind==="meaning"?q.correct:(q.terms[Math.floor(Math.random()*q.terms.length)]||q.correct);
+   let correct=q.kind==="meaning"?(lang==="en"?q.english:lang==="bn"?q.bangla:q.english+" / "+q.bangla):(q.terms[Math.floor(Math.random()*q.terms.length)]||q.correct);
    let distractors;
-   if(q.kind==="meaning") distractors=vocabulary.filter(v=>v.word!==q.word).map(v=>v.bangla);
+   if(q.kind==="meaning") distractors=vocabulary.filter(v=>v.word!==q.word).map(v=>lang==="en"?v.english:lang==="bn"?v.bangla:v.english+" / "+v.bangla);
    else distractors=vocabulary.flatMap(v=>clean(q.kind==="synonym"?v.synonyms:v.antonyms)).filter(x=>x!==correct);
    distractors=[...new Set(distractors)].sort(()=>Math.random()-.5);
    const opts=[...new Set([correct,...distractors.slice(0,Math.max(0,choiceCount-1))])].sort(()=>Math.random()-.5);
    return {...q,correct,options:opts};
  });
  $("quizResult").innerHTML="";
- const lang=$("quizLanguage").value;
  const prompt=(en,bn)=>lang==="en"?en:lang==="bn"?bn:en+'<span class="option-separator"> / </span>'+bn;
  $("quizArea").innerHTML=quiz.map((q,i)=>{
    const en=q.kind==="meaning"?'What is the meaning of “'+esc(q.word)+'”?':q.kind==="synonym"?'Choose a synonym of “'+esc(q.word)+'”.':'Choose an antonym of “'+esc(q.word)+'”.';
