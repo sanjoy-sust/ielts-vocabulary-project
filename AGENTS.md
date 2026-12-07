@@ -13,6 +13,9 @@
 - Avoid misleading synonyms/antonyms; use a clear no-direct-antonym note when appropriate.
 
 ## MCQ behaviour
+- Include vocabulary meaning, synonym and antonym question types.
+- English, বাংলা and Both language choices must all be visible and functional.
+- Meaning questions should use the selected language for answer options; synonym/antonym choices remain English vocabulary terms, with bilingual prompts in Both mode.
 - Language choices: English, বাংলা, Both.
 - Both mode must show question prompts and every answer option in both languages.
 - Support 10/20/40 questions and 2/4/5/10/20/40 answer choices.
