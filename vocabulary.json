@@ -1,0 +1,2722 @@
+[
+  {
+    "word": "abandon",
+    "english": "to leave something behind",
+    "bangla": "পরিত্যাগ করা"
+  },
+  {
+    "word": "ability",
+    "english": "the power or skill to do something",
+    "bangla": "সামর্থ্য"
+  },
+  {
+    "word": "abnormal",
+    "english": "different from what is usual",
+    "bangla": "অস্বাভাবিক"
+  },
+  {
+    "word": "abolish",
+    "english": "to officially end a law or system",
+    "bangla": "বিলুপ্ত করা"
+  },
+  {
+    "word": "abroad",
+    "english": "in or to another country",
+    "bangla": "বিদেশে"
+  },
+  {
+    "word": "absence",
+    "english": "the state of being away",
+    "bangla": "অনুপস্থিতি"
+  },
+  {
+    "word": "absolute",
+    "english": "complete or total",
+    "bangla": "সম্পূর্ণ"
+  },
+  {
+    "word": "absorb",
+    "english": "to take in or soak up",
+    "bangla": "শোষণ করা"
+  },
+  {
+    "word": "abstract",
+    "english": "existing as an idea, not a physical object",
+    "bangla": "বিমূর্ত"
+  },
+  {
+    "word": "abundant",
+    "english": "existing in large quantities",
+    "bangla": "প্রচুর"
+  },
+  {
+    "word": "abuse",
+    "english": "to use wrongly or treat badly",
+    "bangla": "অপব্যবহার / নির্যাতন"
+  },
+  {
+    "word": "academic",
+    "english": "related to education or study",
+    "bangla": "শিক্ষাবিষয়ক"
+  },
+  {
+    "word": "accelerate",
+    "english": "to become faster",
+    "bangla": "ত্বরান্বিত করা"
+  },
+  {
+    "word": "accessible",
+    "english": "easy to reach or use",
+    "bangla": "সহজে ব্যবহারযোগ্য"
+  },
+  {
+    "word": "accommodate",
+    "english": "to provide space or meet a need",
+    "bangla": "জায়গা দেওয়া / মানিয়ে নেওয়া"
+  },
+  {
+    "word": "accompany",
+    "english": "to go somewhere with someone",
+    "bangla": "সঙ্গে যাওয়া"
+  },
+  {
+    "word": "accomplish",
+    "english": "to succeed in doing something",
+    "bangla": "সম্পন্ন করা"
+  },
+  {
+    "word": "accurate",
+    "english": "correct and exact",
+    "bangla": "নির্ভুল"
+  },
+  {
+    "word": "achieve",
+    "english": "to successfully reach a goal",
+    "bangla": "অর্জন করা"
+  },
+  {
+    "word": "acknowledge",
+    "english": "to accept or admit something",
+    "bangla": "স্বীকার করা"
+  },
+  {
+    "word": "acquire",
+    "english": "to gain or obtain something",
+    "bangla": "অর্জন করা"
+  },
+  {
+    "word": "adapt",
+    "english": "to change to suit new conditions",
+    "bangla": "খাপ খাওয়ানো"
+  },
+  {
+    "word": "adequate",
+    "english": "enough or satisfactory",
+    "bangla": "পর্যাপ্ত"
+  },
+  {
+    "word": "adjacent",
+    "english": "next to or very near",
+    "bangla": "সংলগ্ন"
+  },
+  {
+    "word": "adjust",
+    "english": "to change slightly to improve something",
+    "bangla": "সমন্বয় করা"
+  },
+  {
+    "word": "administration",
+    "english": "the management of an organization",
+    "bangla": "প্রশাসন"
+  },
+  {
+    "word": "advocate",
+    "english": "to publicly support an idea",
+    "bangla": "সমর্থন করা"
+  },
+  {
+    "word": "affect",
+    "english": "to influence something",
+    "bangla": "প্রভাবিত করা"
+  },
+  {
+    "word": "affordable",
+    "english": "not too expensive",
+    "bangla": "সাশ্রয়ী"
+  },
+  {
+    "word": "aggregate",
+    "english": "a total formed from several amounts",
+    "bangla": "সমষ্টি"
+  },
+  {
+    "word": "agriculture",
+    "english": "farming and cultivation",
+    "bangla": "কৃষি"
+  },
+  {
+    "word": "allocate",
+    "english": "to distribute for a purpose",
+    "bangla": "বরাদ্দ করা"
+  },
+  {
+    "word": "alternative",
+    "english": "another choice or possibility",
+    "bangla": "বিকল্প"
+  },
+  {
+    "word": "ambiguous",
+    "english": "having more than one possible meaning",
+    "bangla": "দ্ব্যর্থক"
+  },
+  {
+    "word": "analyse",
+    "english": "to examine something carefully",
+    "bangla": "বিশ্লেষণ করা"
+  },
+  {
+    "word": "annual",
+    "english": "happening once every year",
+    "bangla": "বার্ষিক"
+  },
+  {
+    "word": "anticipate",
+    "english": "to expect something to happen",
+    "bangla": "পূর্বানুমান করা"
+  },
+  {
+    "word": "apparent",
+    "english": "easy to see or understand",
+    "bangla": "স্পষ্ট"
+  },
+  {
+    "word": "approach",
+    "english": "a way of dealing with something",
+    "bangla": "পদ্ধতি / এগিয়ে আসা"
+  },
+  {
+    "word": "appropriate",
+    "english": "suitable for a particular situation",
+    "bangla": "উপযুক্ত"
+  },
+  {
+    "word": "approximate",
+    "english": "close to the actual amount",
+    "bangla": "আনুমানিক"
+  },
+  {
+    "word": "arbitrary",
+    "english": "based on personal choice, not reason",
+    "bangla": "খামখেয়ালি"
+  },
+  {
+    "word": "area",
+    "english": "a particular part or region",
+    "bangla": "এলাকা"
+  },
+  {
+    "word": "aspect",
+    "english": "one part or feature of something",
+    "bangla": "দিক / аспект"
+  },
+  {
+    "word": "assess",
+    "english": "to judge or calculate the quality of something",
+    "bangla": "মূল্যায়ন করা"
+  },
+  {
+    "word": "assign",
+    "english": "to give a task or responsibility",
+    "bangla": "দায়িত্ব দেওয়া"
+  },
+  {
+    "word": "assist",
+    "english": "to help someone",
+    "bangla": "সহায়তা করা"
+  },
+  {
+    "word": "assume",
+    "english": "to accept something as true without proof",
+    "bangla": "ধরে নেওয়া"
+  },
+  {
+    "word": "attain",
+    "english": "to succeed in achieving something",
+    "bangla": "অর্জন করা"
+  },
+  {
+    "word": "attitude",
+    "english": "a way of thinking or feeling",
+    "bangla": "মনোভাব"
+  },
+  {
+    "word": "attribute",
+    "english": "a quality or characteristic",
+    "bangla": "বৈশিষ্ট্য"
+  },
+  {
+    "word": "authority",
+    "english": "the power or right to give orders",
+    "bangla": "কর্তৃত্ব"
+  },
+  {
+    "word": "available",
+    "english": "able to be used or obtained",
+    "bangla": "উপলব্ধ"
+  },
+  {
+    "word": "aware",
+    "english": "knowing about something",
+    "bangla": "সচেতন"
+  },
+  {
+    "word": "benefit",
+    "english": "an advantage or positive result",
+    "bangla": "সুবিধা / উপকার"
+  },
+  {
+    "word": "bias",
+    "english": "an unfair preference",
+    "bangla": "পক্ষপাত"
+  },
+  {
+    "word": "capacity",
+    "english": "the ability or maximum amount something can hold",
+    "bangla": "ধারণক্ষমতা / সামর্থ্য"
+  },
+  {
+    "word": "category",
+    "english": "a group of things with shared features",
+    "bangla": "শ্রেণি"
+  },
+  {
+    "word": "cease",
+    "english": "to stop happening",
+    "bangla": "বন্ধ করা"
+  },
+  {
+    "word": "challenge",
+    "english": "a difficult task or problem",
+    "bangla": "চ্যালেঞ্জ"
+  },
+  {
+    "word": "circumstance",
+    "english": "a fact or condition affecting a situation",
+    "bangla": "পরিস্থিতি"
+  },
+  {
+    "word": "cite",
+    "english": "to mention something as evidence",
+    "bangla": "উদ্ধৃত করা"
+  },
+  {
+    "word": "civil",
+    "english": "related to citizens or society",
+    "bangla": "নাগরিক"
+  },
+  {
+    "word": "clarify",
+    "english": "to make something easier to understand",
+    "bangla": "স্পষ্ট করা"
+  },
+  {
+    "word": "classic",
+    "english": "widely recognised as excellent or typical",
+    "bangla": "ধ্রুপদি"
+  },
+  {
+    "word": "coherent",
+    "english": "logical and well organised",
+    "bangla": "সুসংগত"
+  },
+  {
+    "word": "coincide",
+    "english": "to happen at the same time",
+    "bangla": "একই সময়ে ঘটা"
+  },
+  {
+    "word": "collapse",
+    "english": "to fall down or fail suddenly",
+    "bangla": "ধসে পড়া"
+  },
+  {
+    "word": "colleague",
+    "english": "a person you work with",
+    "bangla": "সহকর্মী"
+  },
+  {
+    "word": "commence",
+    "english": "to begin",
+    "bangla": "শুরু করা"
+  },
+  {
+    "word": "comment",
+    "english": "an opinion or statement",
+    "bangla": "মন্তব্য"
+  },
+  {
+    "word": "commission",
+    "english": "an official group or a fee",
+    "bangla": "কমিশন"
+  },
+  {
+    "word": "commit",
+    "english": "to do or promise to do something",
+    "bangla": "প্রতিশ্রুতিবদ্ধ হওয়া"
+  },
+  {
+    "word": "commodity",
+    "english": "a product that can be bought or sold",
+    "bangla": "পণ্য"
+  },
+  {
+    "word": "communicate",
+    "english": "to share information",
+    "bangla": "যোগাযোগ করা"
+  },
+  {
+    "word": "community",
+    "english": "people living in one area or sharing interests",
+    "bangla": "সম্প্রদায়"
+  },
+  {
+    "word": "compatible",
+    "english": "able to exist or work together",
+    "bangla": "সামঞ্জস্যপূর্ণ"
+  },
+  {
+    "word": "compensate",
+    "english": "to repay or make up for a loss",
+    "bangla": "ক্ষতিপূরণ দেওয়া"
+  },
+  {
+    "word": "compile",
+    "english": "to collect information into one place",
+    "bangla": "সংকলন করা"
+  },
+  {
+    "word": "complement",
+    "english": "to make something complete or better",
+    "bangla": "পরিপূরক হওয়া"
+  },
+  {
+    "word": "complex",
+    "english": "having many connected parts",
+    "bangla": "জটিল"
+  },
+  {
+    "word": "component",
+    "english": "one part of a larger whole",
+    "bangla": "উপাদান"
+  },
+  {
+    "word": "compound",
+    "english": "a substance made from elements; to increase",
+    "bangla": "যৌগ / বৃদ্ধি করা"
+  },
+  {
+    "word": "comprehensive",
+    "english": "including nearly everything",
+    "bangla": "বিস্তৃত / ব্যাপক"
+  },
+  {
+    "word": "comprise",
+    "english": "to consist of or include",
+    "bangla": "গঠিত হওয়া"
+  },
+  {
+    "word": "compute",
+    "english": "to calculate",
+    "bangla": "গণনা করা"
+  },
+  {
+    "word": "conceive",
+    "english": "to form an idea",
+    "bangla": "ধারণা করা"
+  },
+  {
+    "word": "concentrate",
+    "english": "to focus attention",
+    "bangla": "মনোযোগ কেন্দ্রীভূত করা"
+  },
+  {
+    "word": "concept",
+    "english": "an idea or principle",
+    "bangla": "ধারণা"
+  },
+  {
+    "word": "conclude",
+    "english": "to reach a decision or finish",
+    "bangla": "উপসংহারে পৌঁছানো"
+  },
+  {
+    "word": "concurrent",
+    "english": "happening at the same time",
+    "bangla": "একযোগে ঘটমান"
+  },
+  {
+    "word": "conduct",
+    "english": "to organise or carry out",
+    "bangla": "পরিচালনা করা"
+  },
+  {
+    "word": "confer",
+    "english": "to discuss or give an honour",
+    "bangla": "আলোচনা করা / প্রদান করা"
+  },
+  {
+    "word": "confine",
+    "english": "to keep within limits",
+    "bangla": "সীমাবদ্ধ রাখা"
+  },
+  {
+    "word": "confirm",
+    "english": "to establish that something is true",
+    "bangla": "নিশ্চিত করা"
+  },
+  {
+    "word": "conflict",
+    "english": "a serious disagreement",
+    "bangla": "সংঘাত"
+  },
+  {
+    "word": "conform",
+    "english": "to behave according to rules",
+    "bangla": "নিয়ম মেনে চলা"
+  },
+  {
+    "word": "consent",
+    "english": "permission or agreement",
+    "bangla": "সম্মতি"
+  },
+  {
+    "word": "consequent",
+    "english": "happening as a result",
+    "bangla": "ফলস্বরূপ"
+  },
+  {
+    "word": "considerable",
+    "english": "large or important enough to notice",
+    "bangla": "উল্লেখযোগ্য"
+  },
+  {
+    "word": "consist",
+    "english": "to be made up of",
+    "bangla": "গঠিত হওয়া"
+  },
+  {
+    "word": "constant",
+    "english": "continuing without change",
+    "bangla": "ধ্রুব / অবিরাম"
+  },
+  {
+    "word": "constitute",
+    "english": "to form or make up",
+    "bangla": "গঠন করা"
+  },
+  {
+    "word": "constrain",
+    "english": "to limit or restrict",
+    "bangla": "সীমাবদ্ধ করা"
+  },
+  {
+    "word": "construct",
+    "english": "to build or create",
+    "bangla": "নির্মাণ করা"
+  },
+  {
+    "word": "consult",
+    "english": "to ask for expert advice",
+    "bangla": "পরামর্শ করা"
+  },
+  {
+    "word": "consume",
+    "english": "to use up or eat",
+    "bangla": "ভোগ করা"
+  },
+  {
+    "word": "contact",
+    "english": "communication with someone",
+    "bangla": "যোগাযোগ"
+  },
+  {
+    "word": "contemporary",
+    "english": "belonging to the present time",
+    "bangla": "সমসাময়িক"
+  },
+  {
+    "word": "context",
+    "english": "the situation surrounding an event",
+    "bangla": "প্রেক্ষাপট"
+  },
+  {
+    "word": "contract",
+    "english": "a formal agreement",
+    "bangla": "চুক্তি"
+  },
+  {
+    "word": "contradict",
+    "english": "to state the opposite of something",
+    "bangla": "বিরোধিতা করা"
+  },
+  {
+    "word": "contrary",
+    "english": "opposite in nature or direction",
+    "bangla": "বিপরীত"
+  },
+  {
+    "word": "contrast",
+    "english": "a clear difference",
+    "bangla": "বৈপরীত্য"
+  },
+  {
+    "word": "contribute",
+    "english": "to give or add something",
+    "bangla": "অবদান রাখা"
+  },
+  {
+    "word": "controversy",
+    "english": "public disagreement or debate",
+    "bangla": "বিতর্ক"
+  },
+  {
+    "word": "convene",
+    "english": "to arrange a meeting",
+    "bangla": "সভা আহ্বান করা"
+  },
+  {
+    "word": "conventional",
+    "english": "usual and widely accepted",
+    "bangla": "প্রচলিত"
+  },
+  {
+    "word": "convert",
+    "english": "to change into another form",
+    "bangla": "রূপান্তর করা"
+  },
+  {
+    "word": "convince",
+    "english": "to make someone believe something",
+    "bangla": "বিশ্বাস করানো"
+  },
+  {
+    "word": "cooperate",
+    "english": "to work together",
+    "bangla": "সহযোগিতা করা"
+  },
+  {
+    "word": "coordinate",
+    "english": "to organise people or activities",
+    "bangla": "সমন্বয় করা"
+  },
+  {
+    "word": "core",
+    "english": "the central or most important part",
+    "bangla": "মূল অংশ"
+  },
+  {
+    "word": "corporate",
+    "english": "related to a company",
+    "bangla": "করপোরেট"
+  },
+  {
+    "word": "correspond",
+    "english": "to match or communicate by letter",
+    "bangla": "মিল থাকা / চিঠি চালাচালি করা"
+  },
+  {
+    "word": "couple",
+    "english": "two people or things together",
+    "bangla": "জোড়া"
+  },
+  {
+    "word": "create",
+    "english": "to make something new",
+    "bangla": "সৃষ্টি করা"
+  },
+  {
+    "word": "culture",
+    "english": "the customs and beliefs of a society",
+    "bangla": "সংস্কৃতি"
+  },
+  {
+    "word": "currency",
+    "english": "the money used in a country",
+    "bangla": "মুদ্রা"
+  },
+  {
+    "word": "cycle",
+    "english": "a series of events repeated regularly",
+    "bangla": "চক্র"
+  },
+  {
+    "word": "data",
+    "english": "facts or information",
+    "bangla": "উপাত্ত"
+  },
+  {
+    "word": "debate",
+    "english": "a formal discussion of opposing views",
+    "bangla": "বিতর্ক"
+  },
+  {
+    "word": "decade",
+    "english": "a period of ten years",
+    "bangla": "দশক"
+  },
+  {
+    "word": "decline",
+    "english": "to decrease or become weaker",
+    "bangla": "হ্রাস পাওয়া"
+  },
+  {
+    "word": "deduce",
+    "english": "to reach a conclusion from evidence",
+    "bangla": "অনুমান করে সিদ্ধান্তে পৌঁছানো"
+  },
+  {
+    "word": "define",
+    "english": "to explain the meaning of something",
+    "bangla": "সংজ্ঞায়িত করা"
+  },
+  {
+    "word": "demonstrate",
+    "english": "to show clearly or prove",
+    "bangla": "প্রদর্শন করা"
+  },
+  {
+    "word": "denote",
+    "english": "to indicate or represent",
+    "bangla": "নির্দেশ করা"
+  },
+  {
+    "word": "deny",
+    "english": "to say something is not true",
+    "bangla": "অস্বীকার করা"
+  },
+  {
+    "word": "depress",
+    "english": "to make someone feel sad or reduce something",
+    "bangla": "হতাশ করা / কমানো"
+  },
+  {
+    "word": "derive",
+    "english": "to obtain from a source",
+    "bangla": "উদ্ভূত হওয়া"
+  },
+  {
+    "word": "design",
+    "english": "to plan how something will look or work",
+    "bangla": "নকশা করা"
+  },
+  {
+    "word": "despite",
+    "english": "without being affected by",
+    "bangla": "সত্ত্বেও"
+  },
+  {
+    "word": "detect",
+    "english": "to discover or notice",
+    "bangla": "শনাক্ত করা"
+  },
+  {
+    "word": "deviate",
+    "english": "to differ from a standard",
+    "bangla": "বিচ্যুত হওয়া"
+  },
+  {
+    "word": "device",
+    "english": "a piece of equipment",
+    "bangla": "যন্ত্র"
+  },
+  {
+    "word": "devote",
+    "english": "to give time or effort to something",
+    "bangla": "নিবেদন করা"
+  },
+  {
+    "word": "differentiate",
+    "english": "to recognise or show differences",
+    "bangla": "পার্থক্য করা"
+  },
+  {
+    "word": "dimension",
+    "english": "a measurable feature or aspect",
+    "bangla": "মাত্রা"
+  },
+  {
+    "word": "diminish",
+    "english": "to become or make smaller",
+    "bangla": "কমে যাওয়া"
+  },
+  {
+    "word": "discrete",
+    "english": "separate and distinct",
+    "bangla": "পৃথক"
+  },
+  {
+    "word": "discriminate",
+    "english": "to treat people unfairly",
+    "bangla": "বৈষম্য করা"
+  },
+  {
+    "word": "displace",
+    "english": "to move something from its usual place",
+    "bangla": "স্থানচ্যুত করা"
+  },
+  {
+    "word": "display",
+    "english": "to show or present",
+    "bangla": "প্রদর্শন করা"
+  },
+  {
+    "word": "dispose",
+    "english": "to get rid of something",
+    "bangla": "ফেলে দেওয়া"
+  },
+  {
+    "word": "distinct",
+    "english": "clearly different",
+    "bangla": "স্বতন্ত্র"
+  },
+  {
+    "word": "distort",
+    "english": "to change the true form or meaning",
+    "bangla": "বিকৃত করা"
+  },
+  {
+    "word": "distribute",
+    "english": "to give out or spread",
+    "bangla": "বিতরণ করা"
+  },
+  {
+    "word": "diverse",
+    "english": "including many different types",
+    "bangla": "বৈচিত্র্যময়"
+  },
+  {
+    "word": "document",
+    "english": "an official written record",
+    "bangla": "নথি"
+  },
+  {
+    "word": "domestic",
+    "english": "related to the home or one's country",
+    "bangla": "গার্হস্থ্য / দেশীয়"
+  },
+  {
+    "word": "dominant",
+    "english": "more powerful or important than others",
+    "bangla": "প্রভাবশালী"
+  },
+  {
+    "word": "dominate",
+    "english": "to control or have power over",
+    "bangla": "আধিপত্য বিস্তার করা"
+  },
+  {
+    "word": "draft",
+    "english": "an early version of a document",
+    "bangla": "খসড়া"
+  },
+  {
+    "word": "drama",
+    "english": "an exciting or emotional event",
+    "bangla": "নাটক / নাটকীয় ঘটনা"
+  },
+  {
+    "word": "duration",
+    "english": "the length of time something lasts",
+    "bangla": "সময়কাল"
+  },
+  {
+    "word": "dynamic",
+    "english": "constantly changing or active",
+    "bangla": "গতিশীল"
+  },
+  {
+    "word": "economy",
+    "english": "the system of production and trade",
+    "bangla": "অর্থনীতি"
+  },
+  {
+    "word": "edit",
+    "english": "to prepare written material for publication",
+    "bangla": "সম্পাদনা করা"
+  },
+  {
+    "word": "element",
+    "english": "a basic part of something",
+    "bangla": "উপাদান"
+  },
+  {
+    "word": "eliminate",
+    "english": "to remove or get rid of",
+    "bangla": "দূর করা"
+  },
+  {
+    "word": "emerge",
+    "english": "to appear or become known",
+    "bangla": "আবির্ভূত হওয়া"
+  },
+  {
+    "word": "emphasis",
+    "english": "special importance given to something",
+    "bangla": "গুরুত্বারোপ"
+  },
+  {
+    "word": "empirical",
+    "english": "based on observation or experiment",
+    "bangla": "অভিজ্ঞতাভিত্তিক"
+  },
+  {
+    "word": "enable",
+    "english": "to make something possible",
+    "bangla": "সক্ষম করা"
+  },
+  {
+    "word": "encounter",
+    "english": "to meet or experience",
+    "bangla": "মুখোমুখি হওয়া"
+  },
+  {
+    "word": "energy",
+    "english": "power used to do work",
+    "bangla": "শক্তি"
+  },
+  {
+    "word": "enhance",
+    "english": "to improve or increase quality",
+    "bangla": "উন্নত করা"
+  },
+  {
+    "word": "enormous",
+    "english": "extremely large",
+    "bangla": "বিশাল"
+  },
+  {
+    "word": "ensure",
+    "english": "to make certain",
+    "bangla": "নিশ্চিত করা"
+  },
+  {
+    "word": "environment",
+    "english": "the natural or social surroundings",
+    "bangla": "পরিবেশ"
+  },
+  {
+    "word": "equate",
+    "english": "to consider two things equal",
+    "bangla": "সমান মনে করা"
+  },
+  {
+    "word": "equivalent",
+    "english": "equal in value or meaning",
+    "bangla": "সমতুল্য"
+  },
+  {
+    "word": "establish",
+    "english": "to create or prove firmly",
+    "bangla": "প্রতিষ্ঠা করা"
+  },
+  {
+    "word": "estimate",
+    "english": "to make an approximate calculation",
+    "bangla": "আনুমানিক হিসাব করা"
+  },
+  {
+    "word": "ethic",
+    "english": "a moral principle",
+    "bangla": "নৈতিক নীতি"
+  },
+  {
+    "word": "ethnic",
+    "english": "relating to a cultural or national group",
+    "bangla": "জাতিগত"
+  },
+  {
+    "word": "evaluate",
+    "english": "to judge the value or quality",
+    "bangla": "মূল্যায়ন করা"
+  },
+  {
+    "word": "eventual",
+    "english": "happening at the end of a process",
+    "bangla": "অবশেষে ঘটবে এমন"
+  },
+  {
+    "word": "evident",
+    "english": "clear or obvious",
+    "bangla": "স্পষ্ট"
+  },
+  {
+    "word": "evolve",
+    "english": "to develop gradually",
+    "bangla": "বিকশিত হওয়া"
+  },
+  {
+    "word": "exceed",
+    "english": "to be greater than a limit",
+    "bangla": "ছাড়িয়ে যাওয়া"
+  },
+  {
+    "word": "exclude",
+    "english": "to leave out",
+    "bangla": "বাদ দেওয়া"
+  },
+  {
+    "word": "exhibit",
+    "english": "to show or display",
+    "bangla": "প্রদর্শন করা"
+  },
+  {
+    "word": "expand",
+    "english": "to become or make larger",
+    "bangla": "প্রসারিত করা"
+  },
+  {
+    "word": "expert",
+    "english": "a person with special knowledge",
+    "bangla": "বিশেষজ্ঞ"
+  },
+  {
+    "word": "explicit",
+    "english": "clear and direct",
+    "bangla": "সুস্পষ্ট"
+  },
+  {
+    "word": "exploit",
+    "english": "to use something for benefit, sometimes unfairly",
+    "bangla": "ব্যবহার করা / শোষণ করা"
+  },
+  {
+    "word": "export",
+    "english": "to send goods to another country",
+    "bangla": "রপ্তানি"
+  },
+  {
+    "word": "expose",
+    "english": "to reveal or make visible",
+    "bangla": "প্রকাশ করা"
+  },
+  {
+    "word": "external",
+    "english": "coming from outside",
+    "bangla": "বাহ্যিক"
+  },
+  {
+    "word": "extract",
+    "english": "to remove or obtain",
+    "bangla": "নিষ্কাশন করা"
+  },
+  {
+    "word": "facilitate",
+    "english": "to make an action easier",
+    "bangla": "সহজতর করা"
+  },
+  {
+    "word": "factor",
+    "english": "a circumstance that influences a result",
+    "bangla": "কারণ / উপাদান"
+  },
+  {
+    "word": "feature",
+    "english": "an important quality or part",
+    "bangla": "বৈশিষ্ট্য"
+  },
+  {
+    "word": "federal",
+    "english": "relating to a central government",
+    "bangla": "যুক্তরাষ্ট্রীয়"
+  },
+  {
+    "word": "fee",
+    "english": "money paid for a service",
+    "bangla": "ফি"
+  },
+  {
+    "word": "file",
+    "english": "a collection of records or documents",
+    "bangla": "ফাইল / নথি"
+  },
+  {
+    "word": "final",
+    "english": "coming at the end",
+    "bangla": "চূড়ান্ত"
+  },
+  {
+    "word": "finance",
+    "english": "the management of money",
+    "bangla": "অর্থায়ন / অর্থব্যবস্থা"
+  },
+  {
+    "word": "finite",
+    "english": "having limits",
+    "bangla": "সসীম"
+  },
+  {
+    "word": "flexible",
+    "english": "able to change or adapt easily",
+    "bangla": "নমনীয়"
+  },
+  {
+    "word": "fluctuate",
+    "english": "to rise and fall irregularly",
+    "bangla": "ওঠানামা করা"
+  },
+  {
+    "word": "focus",
+    "english": "the centre of attention",
+    "bangla": "মনোযোগ"
+  },
+  {
+    "word": "format",
+    "english": "the arrangement or structure of something",
+    "bangla": "বিন্যাস"
+  },
+  {
+    "word": "formula",
+    "english": "a rule or mathematical expression",
+    "bangla": "সূত্র"
+  },
+  {
+    "word": "forthcoming",
+    "english": "about to happen or appear",
+    "bangla": "আসন্ন"
+  },
+  {
+    "word": "foundation",
+    "english": "the base on which something is built",
+    "bangla": "ভিত্তি"
+  },
+  {
+    "word": "framework",
+    "english": "a basic structure or system",
+    "bangla": "কাঠামো"
+  },
+  {
+    "word": "function",
+    "english": "the purpose or activity of something",
+    "bangla": "কার্য / কাজ"
+  },
+  {
+    "word": "fund",
+    "english": "money set aside for a purpose",
+    "bangla": "তহবিল"
+  },
+  {
+    "word": "fundamental",
+    "english": "forming the necessary base",
+    "bangla": "মৌলিক"
+  },
+  {
+    "word": "furthermore",
+    "english": "in addition; also",
+    "bangla": "তদুপরি"
+  },
+  {
+    "word": "generate",
+    "english": "to produce or create",
+    "bangla": "উৎপন্ন করা"
+  },
+  {
+    "word": "generation",
+    "english": "people born around the same time",
+    "bangla": "প্রজন্ম"
+  },
+  {
+    "word": "globe",
+    "english": "the world",
+    "bangla": "পৃথিবী"
+  },
+  {
+    "word": "goal",
+    "english": "an aim or desired result",
+    "bangla": "লক্ষ্য"
+  },
+  {
+    "word": "grade",
+    "english": "a level or mark of quality",
+    "bangla": "মান / শ্রেণি"
+  },
+  {
+    "word": "grant",
+    "english": "to give or allow officially",
+    "bangla": "মঞ্জুর করা"
+  },
+  {
+    "word": "guarantee",
+    "english": "a promise that something will happen",
+    "bangla": "নিশ্চয়তা"
+  },
+  {
+    "word": "guideline",
+    "english": "a general rule or instruction",
+    "bangla": "নির্দেশিকা"
+  },
+  {
+    "word": "hence",
+    "english": "for this reason; therefore",
+    "bangla": "অতএব"
+  },
+  {
+    "word": "hierarchy",
+    "english": "a system ranked by importance",
+    "bangla": "ক্রমবিন্যাস"
+  },
+  {
+    "word": "highlight",
+    "english": "to emphasise or make noticeable",
+    "bangla": "গুরুত্ব তুলে ধরা"
+  },
+  {
+    "word": "hypothesis",
+    "english": "a proposed explanation to be tested",
+    "bangla": "অনুমান / প্রকল্প"
+  },
+  {
+    "word": "identify",
+    "english": "to recognise or name",
+    "bangla": "শনাক্ত করা"
+  },
+  {
+    "word": "ideology",
+    "english": "a system of ideas and beliefs",
+    "bangla": "মতাদর্শ"
+  },
+  {
+    "word": "ignore",
+    "english": "to pay no attention to",
+    "bangla": "উপেক্ষা করা"
+  },
+  {
+    "word": "illustrate",
+    "english": "to explain with examples or pictures",
+    "bangla": "উদাহরণ দিয়ে বোঝানো"
+  },
+  {
+    "word": "image",
+    "english": "a picture or mental representation",
+    "bangla": "ছবি / প্রতিচ্ছবি"
+  },
+  {
+    "word": "immigrate",
+    "english": "to come to live in another country",
+    "bangla": "অভিবাসন করে আসা"
+  },
+  {
+    "word": "impact",
+    "english": "a strong effect or influence",
+    "bangla": "প্রভাব"
+  },
+  {
+    "word": "implement",
+    "english": "to put a plan into action",
+    "bangla": "বাস্তবায়ন করা"
+  },
+  {
+    "word": "implicate",
+    "english": "to show that someone is involved",
+    "bangla": "জড়িত করা"
+  },
+  {
+    "word": "implicit",
+    "english": "suggested but not directly stated",
+    "bangla": "অন্তর্নিহিত"
+  },
+  {
+    "word": "imply",
+    "english": "to suggest without saying directly",
+    "bangla": "ইঙ্গিত করা"
+  },
+  {
+    "word": "impose",
+    "english": "to force a rule or burden",
+    "bangla": "আরোপ করা"
+  },
+  {
+    "word": "incentive",
+    "english": "something that encourages action",
+    "bangla": "প্রণোদনা"
+  },
+  {
+    "word": "incidence",
+    "english": "the rate or occurrence of something",
+    "bangla": "ঘটনার হার"
+  },
+  {
+    "word": "incline",
+    "english": "to tend towards a particular view",
+    "bangla": "ঝোঁক থাকা"
+  },
+  {
+    "word": "income",
+    "english": "money received",
+    "bangla": "আয়"
+  },
+  {
+    "word": "incorporate",
+    "english": "to include as part of a whole",
+    "bangla": "অন্তর্ভুক্ত করা"
+  },
+  {
+    "word": "index",
+    "english": "a list or measure used for reference",
+    "bangla": "সূচি / সূচক"
+  },
+  {
+    "word": "indicate",
+    "english": "to point out or show",
+    "bangla": "নির্দেশ করা"
+  },
+  {
+    "word": "individual",
+    "english": "a single person or thing",
+    "bangla": "ব্যক্তি / স্বতন্ত্র"
+  },
+  {
+    "word": "induce",
+    "english": "to cause something to happen",
+    "bangla": "ঘটানো"
+  },
+  {
+    "word": "inevitable",
+    "english": "certain to happen",
+    "bangla": "অনিবার্য"
+  },
+  {
+    "word": "infer",
+    "english": "to reach a conclusion from evidence",
+    "bangla": "অনুমান করা"
+  },
+  {
+    "word": "infrastructure",
+    "english": "basic systems and services of a society",
+    "bangla": "অবকাঠামো"
+  },
+  {
+    "word": "inherent",
+    "english": "existing as a natural part",
+    "bangla": "সহজাত"
+  },
+  {
+    "word": "inhibit",
+    "english": "to prevent or slow down",
+    "bangla": "বাধা দেওয়া"
+  },
+  {
+    "word": "initial",
+    "english": "happening at the beginning",
+    "bangla": "প্রাথমিক"
+  },
+  {
+    "word": "initiate",
+    "english": "to start something",
+    "bangla": "সূচনা করা"
+  },
+  {
+    "word": "innovation",
+    "english": "a new idea or method",
+    "bangla": "উদ্ভাবন"
+  },
+  {
+    "word": "input",
+    "english": "something put into a system",
+    "bangla": "উপকরণ / ইনপুট"
+  },
+  {
+    "word": "insert",
+    "english": "to put something inside",
+    "bangla": "ঢোকানো"
+  },
+  {
+    "word": "insight",
+    "english": "a deep understanding",
+    "bangla": "অন্তর্দৃষ্টি"
+  },
+  {
+    "word": "inspect",
+    "english": "to examine carefully",
+    "bangla": "পরিদর্শন করা"
+  },
+  {
+    "word": "instance",
+    "english": "an example or occurrence",
+    "bangla": "উদাহরণ"
+  },
+  {
+    "word": "institute",
+    "english": "an organisation for a particular purpose",
+    "bangla": "প্রতিষ্ঠান"
+  },
+  {
+    "word": "instruct",
+    "english": "to teach or give directions",
+    "bangla": "নির্দেশ দেওয়া"
+  },
+  {
+    "word": "integral",
+    "english": "necessary to make a whole complete",
+    "bangla": "অবিচ্ছেদ্য"
+  },
+  {
+    "word": "integrate",
+    "english": "to combine into a whole",
+    "bangla": "একীভূত করা"
+  },
+  {
+    "word": "integrity",
+    "english": "honesty and strong moral principles",
+    "bangla": "সততা / অখণ্ডতা"
+  },
+  {
+    "word": "intelligence",
+    "english": "ability to learn and understand",
+    "bangla": "বুদ্ধিমত্তা"
+  },
+  {
+    "word": "intense",
+    "english": "very strong or extreme",
+    "bangla": "তীব্র"
+  },
+  {
+    "word": "interact",
+    "english": "to communicate or work together",
+    "bangla": "পারস্পরিক ক্রিয়া করা"
+  },
+  {
+    "word": "intermediate",
+    "english": "between two levels or stages",
+    "bangla": "মধ্যবর্তী"
+  },
+  {
+    "word": "internal",
+    "english": "inside or within an organisation",
+    "bangla": "অভ্যন্তরীণ"
+  },
+  {
+    "word": "interpret",
+    "english": "to explain the meaning",
+    "bangla": "ব্যাখ্যা করা"
+  },
+  {
+    "word": "interval",
+    "english": "a period between events",
+    "bangla": "বিরতি / ব্যবধান"
+  },
+  {
+    "word": "intervene",
+    "english": "to become involved to change a situation",
+    "bangla": "হস্তক্ষেপ করা"
+  },
+  {
+    "word": "intrinsic",
+    "english": "belonging naturally to something",
+    "bangla": "অন্তর্নিহিত"
+  },
+  {
+    "word": "invest",
+    "english": "to put money or effort into something",
+    "bangla": "বিনিয়োগ করা"
+  },
+  {
+    "word": "investigate",
+    "english": "to examine in order to discover facts",
+    "bangla": "তদন্ত করা"
+  },
+  {
+    "word": "invoke",
+    "english": "to use or refer to a rule or idea",
+    "bangla": "আহ্বান করা / উল্লেখ করা"
+  },
+  {
+    "word": "involve",
+    "english": "to include or take part",
+    "bangla": "জড়িত করা"
+  },
+  {
+    "word": "isolate",
+    "english": "to separate from others",
+    "bangla": "বিচ্ছিন্ন করা"
+  },
+  {
+    "word": "issue",
+    "english": "an important subject or problem",
+    "bangla": "বিষয় / সমস্যা"
+  },
+  {
+    "word": "item",
+    "english": "one individual thing in a list",
+    "bangla": "বস্তু / উপাদান"
+  },
+  {
+    "word": "journal",
+    "english": "a periodical or personal record",
+    "bangla": "সাময়িকী / দিনলিপি"
+  },
+  {
+    "word": "justify",
+    "english": "to give a good reason for something",
+    "bangla": "যৌক্তিকতা প্রমাণ করা"
+  },
+  {
+    "word": "label",
+    "english": "a word or phrase identifying something",
+    "bangla": "লেবেল / পরিচয়চিহ্ন"
+  },
+  {
+    "word": "labour",
+    "english": "work, especially physical work",
+    "bangla": "শ্রম"
+  },
+  {
+    "word": "layer",
+    "english": "a level or thickness of material",
+    "bangla": "স্তর"
+  },
+  {
+    "word": "lecture",
+    "english": "an educational talk",
+    "bangla": "বক্তৃতা"
+  },
+  {
+    "word": "legal",
+    "english": "allowed by law",
+    "bangla": "আইনগত"
+  },
+  {
+    "word": "legislate",
+    "english": "to make laws",
+    "bangla": "আইন প্রণয়ন করা"
+  },
+  {
+    "word": "levy",
+    "english": "to impose a tax or fee",
+    "bangla": "কর আরোপ করা"
+  },
+  {
+    "word": "liberal",
+    "english": "open to new ideas; relating to freedom",
+    "bangla": "উদার"
+  },
+  {
+    "word": "licence",
+    "english": "official permission",
+    "bangla": "লাইসেন্স"
+  },
+  {
+    "word": "likewise",
+    "english": "in the same way",
+    "bangla": "একইভাবে"
+  },
+  {
+    "word": "link",
+    "english": "a connection between things",
+    "bangla": "সংযোগ"
+  },
+  {
+    "word": "locate",
+    "english": "to find the position of something",
+    "bangla": "অবস্থান নির্ণয় করা"
+  },
+  {
+    "word": "logic",
+    "english": "reasoning based on clear principles",
+    "bangla": "যুক্তি"
+  },
+  {
+    "word": "maintain",
+    "english": "to keep in good condition or continue",
+    "bangla": "বজায় রাখা"
+  },
+  {
+    "word": "major",
+    "english": "important or large",
+    "bangla": "প্রধান / বড়"
+  },
+  {
+    "word": "manipulate",
+    "english": "to control or influence skilfully",
+    "bangla": "নিয়ন্ত্রণ করা / কৌশলে প্রভাবিত করা"
+  },
+  {
+    "word": "manual",
+    "english": "done by hand; a guidebook",
+    "bangla": "হাতে করা / নির্দেশিকা"
+  },
+  {
+    "word": "margin",
+    "english": "the edge or difference between amounts",
+    "bangla": "প্রান্ত / ব্যবধান"
+  },
+  {
+    "word": "mature",
+    "english": "fully developed",
+    "bangla": "পরিণত"
+  },
+  {
+    "word": "maximise",
+    "english": "to make as large as possible",
+    "bangla": "সর্বাধিক করা"
+  },
+  {
+    "word": "mechanism",
+    "english": "a process or system that makes something work",
+    "bangla": "প্রক্রিয়া / কৌশল"
+  },
+  {
+    "word": "media",
+    "english": "means of mass communication",
+    "bangla": "গণমাধ্যম"
+  },
+  {
+    "word": "mediate",
+    "english": "to help settle a disagreement",
+    "bangla": "মধ্যস্থতা করা"
+  },
+  {
+    "word": "medical",
+    "english": "related to medicine or health",
+    "bangla": "চিকিৎসাসংক্রান্ত"
+  },
+  {
+    "word": "medium",
+    "english": "a means or middle level",
+    "bangla": "মাধ্যম / মধ্যম"
+  },
+  {
+    "word": "mental",
+    "english": "related to the mind",
+    "bangla": "মানসিক"
+  },
+  {
+    "word": "method",
+    "english": "a way of doing something",
+    "bangla": "পদ্ধতি"
+  },
+  {
+    "word": "migrate",
+    "english": "to move to another place",
+    "bangla": "স্থানান্তরিত হওয়া"
+  },
+  {
+    "word": "military",
+    "english": "related to armed forces",
+    "bangla": "সামরিক"
+  },
+  {
+    "word": "minimal",
+    "english": "the smallest possible amount",
+    "bangla": "ন্যূনতম"
+  },
+  {
+    "word": "minimise",
+    "english": "to reduce as much as possible",
+    "bangla": "সর্বনিম্ন করা"
+  },
+  {
+    "word": "minimum",
+    "english": "the least amount",
+    "bangla": "সর্বনিম্ন"
+  },
+  {
+    "word": "ministry",
+    "english": "a government department",
+    "bangla": "মন্ত্রণালয়"
+  },
+  {
+    "word": "minor",
+    "english": "less important or smaller",
+    "bangla": "গৌণ / ছোট"
+  },
+  {
+    "word": "mode",
+    "english": "a way or manner of doing something",
+    "bangla": "ধরন / পদ্ধতি"
+  },
+  {
+    "word": "modify",
+    "english": "to change slightly",
+    "bangla": "পরিবর্তন করা"
+  },
+  {
+    "word": "monitor",
+    "english": "to watch and check progress",
+    "bangla": "পর্যবেক্ষণ করা"
+  },
+  {
+    "word": "motive",
+    "english": "a reason for doing something",
+    "bangla": "উদ্দেশ্য"
+  },
+  {
+    "word": "mutual",
+    "english": "shared by two or more people",
+    "bangla": "পারস্পরিক"
+  },
+  {
+    "word": "negate",
+    "english": "to make ineffective or prove false",
+    "bangla": "নাকচ করা"
+  },
+  {
+    "word": "network",
+    "english": "a group of connected people or systems",
+    "bangla": "নেটওয়ার্ক"
+  },
+  {
+    "word": "neutral",
+    "english": "not supporting either side",
+    "bangla": "নিরপেক্ষ"
+  },
+  {
+    "word": "nevertheless",
+    "english": "in spite of that",
+    "bangla": "তা সত্ত্বেও"
+  },
+  {
+    "word": "norm",
+    "english": "a usual standard or pattern",
+    "bangla": "নিয়ম / মানদণ্ড"
+  },
+  {
+    "word": "normal",
+    "english": "usual or expected",
+    "bangla": "স্বাভাবিক"
+  },
+  {
+    "word": "notion",
+    "english": "an idea or belief",
+    "bangla": "ধারণা"
+  },
+  {
+    "word": "notwithstanding",
+    "english": "despite something",
+    "bangla": "সত্ত্বেও"
+  },
+  {
+    "word": "nuclear",
+    "english": "related to the nucleus or atomic energy",
+    "bangla": "পারমাণবিক"
+  },
+  {
+    "word": "objective",
+    "english": "a goal; based on facts",
+    "bangla": "উদ্দেশ্য / নিরপেক্ষ"
+  },
+  {
+    "word": "obtain",
+    "english": "to get something",
+    "bangla": "পাওয়া / অর্জন করা"
+  },
+  {
+    "word": "obvious",
+    "english": "easy to see or understand",
+    "bangla": "স্পষ্ট"
+  },
+  {
+    "word": "occupy",
+    "english": "to take up space or a position",
+    "bangla": "দখল করা"
+  },
+  {
+    "word": "occur",
+    "english": "to happen",
+    "bangla": "ঘটা"
+  },
+  {
+    "word": "odd",
+    "english": "unusual or unexpected",
+    "bangla": "অদ্ভুত"
+  },
+  {
+    "word": "offset",
+    "english": "to balance or compensate for something",
+    "bangla": "ক্ষতিপূরণ করা"
+  },
+  {
+    "word": "ongoing",
+    "english": "continuing at the present time",
+    "bangla": "চলমান"
+  },
+  {
+    "word": "option",
+    "english": "a choice",
+    "bangla": "বিকল্প"
+  },
+  {
+    "word": "orient",
+    "english": "to direct towards a goal",
+    "bangla": "অভিমুখী করা"
+  },
+  {
+    "word": "outcome",
+    "english": "the result of an action",
+    "bangla": "ফলাফল"
+  },
+  {
+    "word": "output",
+    "english": "something produced by a process",
+    "bangla": "উৎপাদন / ফল"
+  },
+  {
+    "word": "overall",
+    "english": "including everything",
+    "bangla": "সামগ্রিক"
+  },
+  {
+    "word": "overlap",
+    "english": "to partly cover or share features",
+    "bangla": "আংশিকভাবে মিলে যাওয়া"
+  },
+  {
+    "word": "overseas",
+    "english": "in or to a foreign country",
+    "bangla": "বিদেশে"
+  },
+  {
+    "word": "panel",
+    "english": "a group of people or a flat section",
+    "bangla": "প্যানেল"
+  },
+  {
+    "word": "paradigm",
+    "english": "a typical example or model",
+    "bangla": "দৃষ্টান্ত"
+  },
+  {
+    "word": "paragraph",
+    "english": "a section of writing",
+    "bangla": "অনুচ্ছেদ"
+  },
+  {
+    "word": "parallel",
+    "english": "side by side; similar",
+    "bangla": "সমান্তরাল"
+  },
+  {
+    "word": "parameter",
+    "english": "a factor that defines a system",
+    "bangla": "পরামিতি"
+  },
+  {
+    "word": "participate",
+    "english": "to take part",
+    "bangla": "অংশগ্রহণ করা"
+  },
+  {
+    "word": "partner",
+    "english": "a person or organisation working with another",
+    "bangla": "অংশীদার"
+  },
+  {
+    "word": "passive",
+    "english": "not actively taking part",
+    "bangla": "নিষ্ক্রিয়"
+  },
+  {
+    "word": "perceive",
+    "english": "to notice or understand",
+    "bangla": "উপলব্ধি করা"
+  },
+  {
+    "word": "percent",
+    "english": "a part per hundred",
+    "bangla": "শতকরা"
+  },
+  {
+    "word": "period",
+    "english": "a length of time",
+    "bangla": "সময়কাল"
+  },
+  {
+    "word": "persist",
+    "english": "to continue despite difficulty",
+    "bangla": "অবিচল থাকা"
+  },
+  {
+    "word": "perspective",
+    "english": "a particular way of viewing something",
+    "bangla": "দৃষ্টিভঙ্গি"
+  },
+  {
+    "word": "phase",
+    "english": "a stage in a process",
+    "bangla": "পর্যায়"
+  },
+  {
+    "word": "phenomenon",
+    "english": "an observable event or fact",
+    "bangla": "ঘটনা / প্রপঞ্চ"
+  },
+  {
+    "word": "philosophy",
+    "english": "the study of fundamental ideas",
+    "bangla": "দর্শন"
+  },
+  {
+    "word": "physical",
+    "english": "related to the body or material things",
+    "bangla": "শারীরিক / ভৌত"
+  },
+  {
+    "word": "plus",
+    "english": "added to; also",
+    "bangla": "যোগ / তাছাড়া"
+  },
+  {
+    "word": "policy",
+    "english": "a plan or principle guiding decisions",
+    "bangla": "নীতি"
+  },
+  {
+    "word": "portion",
+    "english": "a part of a whole",
+    "bangla": "অংশ"
+  },
+  {
+    "word": "pose",
+    "english": "to present a problem or question",
+    "bangla": "উত্থাপন করা"
+  },
+  {
+    "word": "positive",
+    "english": "good or confident; greater than zero",
+    "bangla": "ইতিবাচক"
+  },
+  {
+    "word": "potential",
+    "english": "possible or capable of becoming real",
+    "bangla": "সম্ভাব্য / সম্ভাবনা"
+  },
+  {
+    "word": "practitioner",
+    "english": "a person who works in a profession",
+    "bangla": "পেশাজীবী"
+  },
+  {
+    "word": "precede",
+    "english": "to come before",
+    "bangla": "আগে আসা"
+  },
+  {
+    "word": "precise",
+    "english": "exact and accurate",
+    "bangla": "সুনির্দিষ্ট"
+  },
+  {
+    "word": "predict",
+    "english": "to say what may happen",
+    "bangla": "পূর্বাভাস দেওয়া"
+  },
+  {
+    "word": "predominant",
+    "english": "more common or powerful than others",
+    "bangla": "প্রধান / প্রাধান্যশীল"
+  },
+  {
+    "word": "preliminary",
+    "english": "coming before the main part",
+    "bangla": "প্রাথমিক"
+  },
+  {
+    "word": "presume",
+    "english": "to suppose something is true",
+    "bangla": "ধরে নেওয়া"
+  },
+  {
+    "word": "previous",
+    "english": "happening before",
+    "bangla": "পূর্ববর্তী"
+  },
+  {
+    "word": "primary",
+    "english": "first or most important",
+    "bangla": "প্রাথমিক / প্রধান"
+  },
+  {
+    "word": "prime",
+    "english": "main or most important",
+    "bangla": "প্রধান"
+  },
+  {
+    "word": "principal",
+    "english": "the most important; a school head",
+    "bangla": "প্রধান"
+  },
+  {
+    "word": "principle",
+    "english": "a basic rule or belief",
+    "bangla": "নীতি"
+  },
+  {
+    "word": "prior",
+    "english": "earlier in time",
+    "bangla": "পূর্ববর্তী"
+  },
+  {
+    "word": "priority",
+    "english": "something more important than others",
+    "bangla": "অগ্রাধিকার"
+  },
+  {
+    "word": "proceed",
+    "english": "to continue or move forward",
+    "bangla": "এগিয়ে যাওয়া"
+  },
+  {
+    "word": "process",
+    "english": "a series of actions",
+    "bangla": "প্রক্রিয়া"
+  },
+  {
+    "word": "professional",
+    "english": "related to a job requiring skill",
+    "bangla": "পেশাদার"
+  },
+  {
+    "word": "prohibit",
+    "english": "to officially forbid",
+    "bangla": "নিষিদ্ধ করা"
+  },
+  {
+    "word": "project",
+    "english": "a planned piece of work",
+    "bangla": "প্রকল্প"
+  },
+  {
+    "word": "promote",
+    "english": "to encourage or support",
+    "bangla": "উন্নীত করা / প্রচার করা"
+  },
+  {
+    "word": "proportion",
+    "english": "a part compared with the whole",
+    "bangla": "অনুপাত"
+  },
+  {
+    "word": "prospect",
+    "english": "the possibility of future success",
+    "bangla": "সম্ভাবনা"
+  },
+  {
+    "word": "protocol",
+    "english": "a formal set of rules",
+    "bangla": "প্রটোকল / নিয়মাবলি"
+  },
+  {
+    "word": "psychology",
+    "english": "the study of the mind and behaviour",
+    "bangla": "মনোবিজ্ঞান"
+  },
+  {
+    "word": "publication",
+    "english": "the act of publishing or a published work",
+    "bangla": "প্রকাশনা"
+  },
+  {
+    "word": "publish",
+    "english": "to make information publicly available",
+    "bangla": "প্রকাশ করা"
+  },
+  {
+    "word": "purchase",
+    "english": "to buy something",
+    "bangla": "ক্রয় করা"
+  },
+  {
+    "word": "pursue",
+    "english": "to follow or try to achieve",
+    "bangla": "অনুসরণ করা"
+  },
+  {
+    "word": "qualitative",
+    "english": "related to qualities rather than numbers",
+    "bangla": "গুণগত"
+  },
+  {
+    "word": "quote",
+    "english": "to repeat someone else's words",
+    "bangla": "উদ্ধৃত করা"
+  },
+  {
+    "word": "radical",
+    "english": "very new or different; fundamental",
+    "bangla": "আমূল / মৌলিক"
+  },
+  {
+    "word": "random",
+    "english": "chosen without a plan",
+    "bangla": "এলোমেলো"
+  },
+  {
+    "word": "range",
+    "english": "a variety or distance between limits",
+    "bangla": "পরিসর"
+  },
+  {
+    "word": "ratio",
+    "english": "the relationship between two amounts",
+    "bangla": "অনুপাত"
+  },
+  {
+    "word": "rational",
+    "english": "based on reason",
+    "bangla": "যুক্তিসংগত"
+  },
+  {
+    "word": "react",
+    "english": "to respond to something",
+    "bangla": "প্রতিক্রিয়া দেখানো"
+  },
+  {
+    "word": "recover",
+    "english": "to return to a normal state",
+    "bangla": "সেরে ওঠা / পুনরুদ্ধার করা"
+  },
+  {
+    "word": "refine",
+    "english": "to improve by making small changes",
+    "bangla": "পরিমার্জন করা"
+  },
+  {
+    "word": "regime",
+    "english": "a system or method of government",
+    "bangla": "শাসনব্যবস্থা"
+  },
+  {
+    "word": "region",
+    "english": "a particular area",
+    "bangla": "অঞ্চল"
+  },
+  {
+    "word": "register",
+    "english": "to record officially",
+    "bangla": "নিবন্ধন করা"
+  },
+  {
+    "word": "regulate",
+    "english": "to control by rules",
+    "bangla": "নিয়ন্ত্রণ করা"
+  },
+  {
+    "word": "reinforce",
+    "english": "to strengthen or support",
+    "bangla": "শক্তিশালী করা"
+  },
+  {
+    "word": "reject",
+    "english": "to refuse to accept",
+    "bangla": "প্রত্যাখ্যান করা"
+  },
+  {
+    "word": "relax",
+    "english": "to become less strict or tense",
+    "bangla": "শিথিল করা"
+  },
+  {
+    "word": "release",
+    "english": "to let go or make available",
+    "bangla": "মুক্তি দেওয়া / প্রকাশ করা"
+  },
+  {
+    "word": "relevant",
+    "english": "closely connected to the subject",
+    "bangla": "প্রাসঙ্গিক"
+  },
+  {
+    "word": "reliable",
+    "english": "able to be trusted",
+    "bangla": "নির্ভরযোগ্য"
+  },
+  {
+    "word": "rely",
+    "english": "to depend on",
+    "bangla": "নির্ভর করা"
+  },
+  {
+    "word": "remove",
+    "english": "to take away",
+    "bangla": "অপসারণ করা"
+  },
+  {
+    "word": "require",
+    "english": "to need or demand",
+    "bangla": "প্রয়োজন হওয়া"
+  },
+  {
+    "word": "research",
+    "english": "systematic study to discover facts",
+    "bangla": "গবেষণা"
+  },
+  {
+    "word": "reside",
+    "english": "to live in a place",
+    "bangla": "বাস করা"
+  },
+  {
+    "word": "resolve",
+    "english": "to solve a problem",
+    "bangla": "সমাধান করা"
+  },
+  {
+    "word": "resource",
+    "english": "a useful supply or source",
+    "bangla": "সম্পদ"
+  },
+  {
+    "word": "respond",
+    "english": "to answer or react",
+    "bangla": "সাড়া দেওয়া"
+  },
+  {
+    "word": "restore",
+    "english": "to bring back to an earlier condition",
+    "bangla": "পুনরুদ্ধার করা"
+  },
+  {
+    "word": "restrain",
+    "english": "to control or limit",
+    "bangla": "সংযত করা"
+  },
+  {
+    "word": "restrict",
+    "english": "to limit or control",
+    "bangla": "সীমিত করা"
+  },
+  {
+    "word": "retain",
+    "english": "to keep or continue to have",
+    "bangla": "ধরে রাখা"
+  },
+  {
+    "word": "reveal",
+    "english": "to make known",
+    "bangla": "প্রকাশ করা"
+  },
+  {
+    "word": "revenue",
+    "english": "income, especially for an organisation or government",
+    "bangla": "রাজস্ব"
+  },
+  {
+    "word": "reverse",
+    "english": "to change to the opposite direction",
+    "bangla": "উল্টে দেওয়া"
+  },
+  {
+    "word": "revise",
+    "english": "to review and improve",
+    "bangla": "সংশোধন করা"
+  },
+  {
+    "word": "revolution",
+    "english": "a major change or overthrow",
+    "bangla": "বিপ্লব"
+  },
+  {
+    "word": "role",
+    "english": "the function or position of someone",
+    "bangla": "ভূমিকা"
+  },
+  {
+    "word": "route",
+    "english": "a way from one place to another",
+    "bangla": "পথ"
+  },
+  {
+    "word": "scenario",
+    "english": "a possible situation or sequence of events",
+    "bangla": "সম্ভাব্য পরিস্থিতি"
+  },
+  {
+    "word": "schedule",
+    "english": "a plan of times and activities",
+    "bangla": "সময়সূচি"
+  },
+  {
+    "word": "scheme",
+    "english": "a plan or system",
+    "bangla": "পরিকল্পনা"
+  },
+  {
+    "word": "scope",
+    "english": "the range or extent of something",
+    "bangla": "পরিধি"
+  },
+  {
+    "word": "section",
+    "english": "one part of a larger whole",
+    "bangla": "অংশ / বিভাগ"
+  },
+  {
+    "word": "sector",
+    "english": "a part of an economy or society",
+    "bangla": "খাত"
+  },
+  {
+    "word": "secure",
+    "english": "safe; to obtain successfully",
+    "bangla": "নিরাপদ / নিশ্চিত করা"
+  },
+  {
+    "word": "seek",
+    "english": "to try to find or obtain",
+    "bangla": "খোঁজা"
+  },
+  {
+    "word": "select",
+    "english": "to choose",
+    "bangla": "নির্বাচন করা"
+  },
+  {
+    "word": "sequence",
+    "english": "a particular order of things",
+    "bangla": "ক্রম"
+  },
+  {
+    "word": "series",
+    "english": "a number of related events or items",
+    "bangla": "ধারা / সিরিজ"
+  },
+  {
+    "word": "sex",
+    "english": "biological distinction between male and female",
+    "bangla": "লিঙ্গ"
+  },
+  {
+    "word": "shift",
+    "english": "to move or change",
+    "bangla": "পরিবর্তন / স্থানান্তর"
+  },
+  {
+    "word": "significant",
+    "english": "important or large enough to matter",
+    "bangla": "উল্লেখযোগ্য"
+  },
+  {
+    "word": "similar",
+    "english": "almost the same",
+    "bangla": "অনুরূপ"
+  },
+  {
+    "word": "simulate",
+    "english": "to imitate a real situation",
+    "bangla": "অনুকরণ করা"
+  },
+  {
+    "word": "site",
+    "english": "a place or location",
+    "bangla": "স্থান"
+  },
+  {
+    "word": "so-called",
+    "english": "named in a particular way, often with doubt",
+    "bangla": "তথাকথিত"
+  },
+  {
+    "word": "sole",
+    "english": "only one",
+    "bangla": "একমাত্র"
+  },
+  {
+    "word": "somewhat",
+    "english": "to some degree",
+    "bangla": "কিছুটা"
+  },
+  {
+    "word": "source",
+    "english": "the place something comes from",
+    "bangla": "উৎস"
+  },
+  {
+    "word": "specific",
+    "english": "clearly defined or particular",
+    "bangla": "নির্দিষ্ট"
+  },
+  {
+    "word": "specify",
+    "english": "to state clearly and exactly",
+    "bangla": "নির্দিষ্ট করে বলা"
+  },
+  {
+    "word": "sphere",
+    "english": "an area of activity or a round object",
+    "bangla": "ক্ষেত্র / গোলক"
+  },
+  {
+    "word": "stable",
+    "english": "not likely to change or fall",
+    "bangla": "স্থিতিশীল"
+  },
+  {
+    "word": "statistic",
+    "english": "a numerical fact or piece of data",
+    "bangla": "পরিসংখ্যান"
+  },
+  {
+    "word": "status",
+    "english": "the position or condition of something",
+    "bangla": "অবস্থা / মর্যাদা"
+  },
+  {
+    "word": "strategy",
+    "english": "a plan to achieve a goal",
+    "bangla": "কৌশল"
+  },
+  {
+    "word": "stress",
+    "english": "pressure or emphasis",
+    "bangla": "চাপ / গুরুত্ব"
+  },
+  {
+    "word": "structure",
+    "english": "the way parts are arranged",
+    "bangla": "কাঠামো"
+  },
+  {
+    "word": "style",
+    "english": "a particular way of doing something",
+    "bangla": "শৈলী"
+  },
+  {
+    "word": "submit",
+    "english": "to present something for consideration",
+    "bangla": "জমা দেওয়া"
+  },
+  {
+    "word": "subordinate",
+    "english": "lower in rank or importance",
+    "bangla": "অধস্তন"
+  },
+  {
+    "word": "subsequent",
+    "english": "happening after something else",
+    "bangla": "পরবর্তী"
+  },
+  {
+    "word": "subsidy",
+    "english": "money given to support an activity",
+    "bangla": "ভর্তুকি"
+  },
+  {
+    "word": "substitute",
+    "english": "to use one thing instead of another",
+    "bangla": "বিকল্প হিসেবে ব্যবহার করা"
+  },
+  {
+    "word": "successive",
+    "english": "following one after another",
+    "bangla": "পরপর"
+  },
+  {
+    "word": "sufficient",
+    "english": "enough for a purpose",
+    "bangla": "যথেষ্ট"
+  },
+  {
+    "word": "sum",
+    "english": "the total amount",
+    "bangla": "যোগফল / মোট"
+  },
+  {
+    "word": "summary",
+    "english": "a short statement of main points",
+    "bangla": "সারসংক্ষেপ"
+  },
+  {
+    "word": "supplement",
+    "english": "something added to improve or complete",
+    "bangla": "পরিপূরক"
+  },
+  {
+    "word": "survey",
+    "english": "a study of people's opinions or conditions",
+    "bangla": "জরিপ"
+  },
+  {
+    "word": "survive",
+    "english": "to stay alive or continue to exist",
+    "bangla": "বেঁচে থাকা"
+  },
+  {
+    "word": "suspend",
+    "english": "to stop temporarily",
+    "bangla": "সাময়িকভাবে স্থগিত করা"
+  },
+  {
+    "word": "sustain",
+    "english": "to maintain or support over time",
+    "bangla": "বজায় রাখা"
+  },
+  {
+    "word": "symbol",
+    "english": "a sign representing an idea",
+    "bangla": "প্রতীক"
+  },
+  {
+    "word": "tape",
+    "english": "a narrow strip or recording medium",
+    "bangla": "ফিতা / টেপ"
+  },
+  {
+    "word": "target",
+    "english": "an aim or object to be reached",
+    "bangla": "লক্ষ্য"
+  },
+  {
+    "word": "task",
+    "english": "a piece of work to be done",
+    "bangla": "কাজ"
+  },
+  {
+    "word": "team",
+    "english": "a group working together",
+    "bangla": "দল"
+  },
+  {
+    "word": "technical",
+    "english": "related to practical or scientific skills",
+    "bangla": "কারিগরি"
+  },
+  {
+    "word": "technique",
+    "english": "a method of doing something",
+    "bangla": "কৌশল"
+  },
+  {
+    "word": "technology",
+    "english": "the use of scientific knowledge in practice",
+    "bangla": "প্রযুক্তি"
+  },
+  {
+    "word": "temporary",
+    "english": "lasting for a limited time",
+    "bangla": "অস্থায়ী"
+  },
+  {
+    "word": "tense",
+    "english": "a form of a verb showing time; nervous",
+    "bangla": "কাল / উত্তেজিত"
+  },
+  {
+    "word": "terminate",
+    "english": "to bring to an end",
+    "bangla": "সমাপ্ত করা"
+  },
+  {
+    "word": "text",
+    "english": "written or printed words",
+    "bangla": "লেখা / পাঠ্য"
+  },
+  {
+    "word": "theme",
+    "english": "the main subject or idea",
+    "bangla": "মূলভাব"
+  },
+  {
+    "word": "theory",
+    "english": "a set of ideas explaining something",
+    "bangla": "তত্ত্ব"
+  },
+  {
+    "word": "thereby",
+    "english": "as a result of that",
+    "bangla": "এর ফলে"
+  },
+  {
+    "word": "thesis",
+    "english": "a long piece of research writing",
+    "bangla": "গবেষণাপত্র"
+  },
+  {
+    "word": "topic",
+    "english": "the subject being discussed",
+    "bangla": "বিষয়"
+  },
+  {
+    "word": "trace",
+    "english": "to find or follow the origin",
+    "bangla": "অনুসরণ করা / চিহ্ন"
+  },
+  {
+    "word": "tradition",
+    "english": "a custom passed through generations",
+    "bangla": "ঐতিহ্য"
+  },
+  {
+    "word": "transfer",
+    "english": "to move from one place to another",
+    "bangla": "স্থানান্তর করা"
+  },
+  {
+    "word": "transform",
+    "english": "to change completely",
+    "bangla": "রূপান্তর করা"
+  },
+  {
+    "word": "transition",
+    "english": "the process of changing",
+    "bangla": "পরিবর্তন / উত্তরণ"
+  },
+  {
+    "word": "transmit",
+    "english": "to send or pass on",
+    "bangla": "প্রেরণ করা"
+  },
+  {
+    "word": "transport",
+    "english": "to carry people or goods",
+    "bangla": "পরিবহন করা"
+  },
+  {
+    "word": "trend",
+    "english": "a general direction of change",
+    "bangla": "প্রবণতা"
+  },
+  {
+    "word": "trigger",
+    "english": "to cause something to happen",
+    "bangla": "ঘটিয়ে তোলা"
+  },
+  {
+    "word": "ultimate",
+    "english": "final or most important",
+    "bangla": "চূড়ান্ত"
+  },
+  {
+    "word": "undergo",
+    "english": "to experience or be subjected to",
+    "bangla": "মধ্য দিয়ে যাওয়া"
+  },
+  {
+    "word": "underlie",
+    "english": "to be the basis of something",
+    "bangla": "ভিত্তি হিসেবে থাকা"
+  },
+  {
+    "word": "undertake",
+    "english": "to begin or agree to do something",
+    "bangla": "দায়িত্ব নেওয়া"
+  },
+  {
+    "word": "uniform",
+    "english": "the same throughout",
+    "bangla": "অভিন্ন / পোশাক"
+  },
+  {
+    "word": "unify",
+    "english": "to bring together as one",
+    "bangla": "একত্রিত করা"
+  },
+  {
+    "word": "unique",
+    "english": "being the only one of its kind",
+    "bangla": "অনন্য"
+  },
+  {
+    "word": "utilise",
+    "english": "to use something effectively",
+    "bangla": "ব্যবহার করা"
+  },
+  {
+    "word": "valid",
+    "english": "based on reason or acceptable rules",
+    "bangla": "বৈধ"
+  },
+  {
+    "word": "vary",
+    "english": "to change or be different",
+    "bangla": "ভিন্ন হওয়া"
+  },
+  {
+    "word": "vehicle",
+    "english": "a means of transport",
+    "bangla": "যানবাহন"
+  },
+  {
+    "word": "version",
+    "english": "a particular form of something",
+    "bangla": "সংস্করণ"
+  },
+  {
+    "word": "via",
+    "english": "through or by way of",
+    "bangla": "মাধ্যমে"
+  },
+  {
+    "word": "violate",
+    "english": "to break a rule or law",
+    "bangla": "লঙ্ঘন করা"
+  },
+  {
+    "word": "virtual",
+    "english": "existing mainly online or by computer",
+    "bangla": "ভার্চুয়াল"
+  },
+  {
+    "word": "visible",
+    "english": "able to be seen",
+    "bangla": "দৃশ্যমান"
+  },
+  {
+    "word": "vision",
+    "english": "the ability to see; a future plan",
+    "bangla": "দৃষ্টি / দূরদৃষ্টি"
+  },
+  {
+    "word": "visual",
+    "english": "related to seeing or sight",
+    "bangla": "দৃশ্যগত"
+  },
+  {
+    "word": "volume",
+    "english": "the amount of space or a book in a series",
+    "bangla": "আয়তন / খণ্ড"
+  },
+  {
+    "word": "voluntary",
+    "english": "done by choice, not force",
+    "bangla": "স্বেচ্ছাসেবী"
+  },
+  {
+    "word": "welfare",
+    "english": "health, happiness and well-being",
+    "bangla": "কল্যাণ"
+  },
+  {
+    "word": "whereas",
+    "english": "while on the contrary",
+    "bangla": "অন্যদিকে"
+  },
+  {
+    "word": "whereby",
+    "english": "by which method or means",
+    "bangla": "যার মাধ্যমে"
+  },
+  {
+    "word": "widespread",
+    "english": "found over a large area",
+    "bangla": "ব্যাপক"
+  },
+  {
+    "word": "willing",
+    "english": "ready or happy to do something",
+    "bangla": "ইচ্ছুক"
+  },
+  {
+    "word": "withdraw",
+    "english": "to take back or remove",
+    "bangla": "প্রত্যাহার করা"
+  },
+  {
+    "word": "worthwhile",
+    "english": "worth the time or effort",
+    "bangla": "সার্থক"
+  },
+  {
+    "word": "yield",
+    "english": "to produce or give way",
+    "bangla": "উৎপাদন করা / уступতি দেওয়া"
+  }
+]
